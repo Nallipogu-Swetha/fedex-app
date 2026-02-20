@@ -10,7 +10,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/<your-username>/fedex-app.git'
+                git branch: 'main', url: 'https://github.com/<Nallipogu-Swetha>/fedex-app.git'
             }
         }
 
